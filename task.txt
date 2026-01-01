@@ -1,0 +1,24 @@
+Time embedding theory
+
+Try maxpool in pooling
+
+Check if connection is build after pooling layer gives better performance
+
+check if changing initail kernel or padding size change can make any impact
+
+Change time_emb_dim
+
+Add dropout layer
+
+// done // needs to use model.train after evaluation is done , if I used model.eval in 
+evaluation phase 
+
+call lr_scheduler.step()
+
+change env location and git init location
+
+remove one layer from both
+
+// using groupnorm
+
+use better coise beta lr_scheduler

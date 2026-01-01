@@ -1,0 +1,34 @@
+#  Dataset prework
+
+## Scheduler 
+use DDPMScheduler of diffusion huggin.
+
+# Unet build 
+
+## model
+tm = time embedding
+
+downsample(3, 64) -> 32*32  
+downsample(64, 128) -> 16
+downsample(128, 256) -> 8
+downsample(256, 512) -> 4
+
+
+
+##### downconv block
+conv - batchNorm - ReLu
+
+#### DoubleConv
+x = downconv
+x = x + time embedding
+x = downconv
+
+### downsample block
+x = DoubleConv
+xp = maxpool(x)
+return x, xp
+
+
+### upsample block
+
+Unet main archi build
